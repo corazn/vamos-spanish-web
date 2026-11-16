@@ -579,7 +579,7 @@
         proof = el("button", { class: "quote__proof", type: "button", text: get("feedback.proofLabel") || "Xem tin nhắn gốc" });
         proof.addEventListener("click", function () { openLightbox(proofs.indexOf(f.image), proofs); });
       }
-      box.appendChild(el("article", { class: "quote reveal" }, [
+      box.appendChild(el("article", { class: "quote" }, [
         el("span", { class: "quote__mark", text: "“", "aria-hidden": "true" }),
         el("p", { class: "quote__text", text: f.quote }),
         el("div", { class: "quote__foot" }, [
@@ -592,6 +592,47 @@
         ]),
       ]));
     });
+
+    // carousel: arrows page through, one dot per page of visible cards
+    var wrap = box.closest(".quotes-carousel");
+    var btns = wrap.querySelectorAll(".quotes__nav .round-btn");
+    var dotsBox = wrap.querySelector(".quotes__dots");
+    var cards = box.children;
+    function perPage() {
+      var c = cards[0];
+      return c ? Math.max(1, Math.round(box.clientWidth / (c.getBoundingClientRect().width + 20))) : 1;
+    }
+    function page() { return cards[0] ? Math.round(box.scrollLeft / (cards[0].getBoundingClientRect().width + 20) / perPage()) : 0; }
+    function goTo(p) {
+      var c = cards[Math.min(p * perPage(), cards.length - 1)];
+      if (c) box.scrollTo({ left: c.offsetLeft - box.offsetLeft });
+    }
+    function buildDots() {
+      var n = Math.ceil(cards.length / perPage());
+      dotsBox.innerHTML = "";
+      for (var p = 0; p < n; p++) {
+        (function (p) {
+          var d = el("button", { type: "button", tabindex: "-1" });
+          d.addEventListener("click", function () { goTo(p); });
+          dotsBox.appendChild(d);
+        })(p);
+      }
+      dotsBox.hidden = n < 2;
+      update();
+    }
+    function update() {
+      var max = box.scrollWidth - box.clientWidth - 2;
+      btns[0].disabled = box.scrollLeft <= 2;
+      btns[1].disabled = box.scrollLeft >= max;
+      var cur = box.scrollLeft >= max ? dotsBox.children.length - 1 : page();
+      [].forEach.call(dotsBox.children, function (d, i) { d.classList.toggle("is-active", i === cur); });
+    }
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () { goTo(page() + Number(b.getAttribute("data-dir"))); });
+    });
+    box.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", buildDots);
+    buildDots();
   })();
 
   /* ---------- workshop marquee ---------- */

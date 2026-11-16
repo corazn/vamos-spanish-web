@@ -130,6 +130,12 @@ window.SITE = {
         photo: "images/giao-vien-5.jpg",
       },
       {
+        name: "Cô Mỹ Hảo",
+        role: "",
+        bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha, Đại học KHXH&NV TP.HCM | Hơn 7 năm dạy tiếng Anh và tiếng Tây Ban Nha | Làm việc trong lĩnh vực công nghệ thông tin, phân tích và đánh giá dữ liệu",
+        photo: "images/giao-vien-6.jpg",
+      },
+      {
         name: "Cô Khánh Linh",
         role: "",
         bio: "Thạc sĩ Thiết kế trải nghiệm số - Đại học BAU, Barcelona (Tây Ban Nha) | Cử nhân loại giỏi ngành Mỹ Thuật - Đại học La Laguna (Tây Ban Nha) | Hơn 7 năm sinh sống, học tập và làm việc thực tế tại Tây Ban Nha",
@@ -142,12 +148,6 @@ window.SITE = {
         bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha - Đại học Hà Nội (HANU) | Học bổng trao đổi sinh Erasmus + tại trường ĐH Sevilla (Tây Ban Nha) | Từng là trợ lý văn hóa và báo chí của Đại Sứ Quán Venezuela",
         photo: "images/giao-vien-9.jpg",
         focus: "62% 45%",
-      },
-      {
-        name: "Cô Mỹ Hảo",
-        role: "",
-        bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha, Đại học KHXH&NV TP.HCM | Hơn 7 năm dạy tiếng Anh và tiếng Tây Ban Nha | Làm việc trong lĩnh vực công nghệ thông tin, phân tích và đánh giá dữ liệu",
-        photo: "images/giao-vien-6.jpg",
       },
       {
         name: "Cô Minh Nguyễn",
@@ -166,6 +166,18 @@ window.SITE = {
         role: "",
         bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha, ĐH Hà Nội (HANU) | 4 năm kinh nghiệm giảng dạy ngoại ngữ, sở hữu nền tảng kiến thức vững chắc về văn hoá Tây Ban Nha - Mỹ Latinh",
         photo: "images/giao-vien-11.jpg",
+      },
+      {
+        name: "Cô Hoàng Anh",
+        role: "",
+        bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha, trường Đại học Hà Nội (HANU) | 4 năm kinh nghiệm dạy ngoại ngữ offline và online | 2 năm kinh nghiệm làm việc trong môi trường sử dụng tiếng Tây Ban Nha: du lịch, dịch thuật, giảng dạy, etc",
+        photo: "images/giao-vien-12.jpg",
+      },
+      {
+        name: "Cô Minh Châu",
+        role: "",
+        bio: "Cử nhân ngành Ngôn ngữ Tây Ban Nha – Chuyên ngành Biên – Phiên dịch - Đại học Hà Nội (HANU) | 4 năm kinh nghiệm giảng dạy ngoại ngữ offline và online cho học viên nhiều độ tuổi | Kinh nghiệm làm việc thực tế trong môi trường giao tiếp tiếng Tây Ban Nha như du lịch, xuất nhập khẩu, etc",
+        photo: "images/giao-vien-13.jpg",
       },
     ],
 
@@ -495,6 +507,26 @@ window.SITE = {
         quote: "Mình thấy tiến độ học vừa phải. Cô giáo cho học sinh luyện tập nhiều.",
         name: "Billy", class: "A1.1",
         image: "images/feedback-3.jpg",
+      },
+      {
+        quote: "Cô giảng vừa nghe dễ hiểu và em thấy dễ tiếp thu kiến thức từ những bài giảng của cô. Cô Minh rất dễ thương và có trách nhiệm với việc dạy học của mình ạ.",
+        name: "Thùy Trang", class: "A1.1",
+        image: "images/feedback-10.jpg",
+      },
+      {
+        quote: "Cô dạy hay với dễ thương, take care lắm ạ.",
+        name: "Quỳnh Trang", class: "A1.1",
+        image: "images/feedback-11.jpg",
+      },
+      {
+        quote: "Em thích học cô Linh lắm ạ, cô tâm lý mà giảng bài cũng hay quá trời luôn, nên mấy hôm nay em cố gắng thu xếp để có thể theo học tiếp lớp cô.",
+        name: "Thanh Hoan", class: "A1.1",
+        image: "images/feedback-12.jpg",
+      },
+      {
+        quote: "Mình đăng ký lớp A2.2 của cô Hảo tiếp Vamos nhé. Nếu được thì cho mình đặt chỗ lớp của cô tới B2 luôn nha 😂",
+        name: "Như Châu", class: "A2.1",
+        image: "images/feedback-13.jpg",
       },
     ],
   },
