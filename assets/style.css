@@ -771,10 +771,11 @@ body.has-lightbox { overflow: hidden; }
   border: 1px solid var(--line); border-left: 6px solid var(--step); border-radius: 16px;
   padding: 22px 26px;
 }
-@media (min-width: 860px) { .level-head { grid-template-columns: 1fr auto; align-items: center; } }
+/* same 1.6 : 1 split as the units / grammar row below, so the stats line up with the grammar box */
+@media (min-width: 860px) { .level-head { grid-template-columns: 1.6fr 1fr; align-items: center; } }
 .level-head__eyebrow { font-size: var(--fs-caption); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .level-head__code { margin: 2px 0 0; font-family: var(--font-head); font-weight: 700; font-size: var(--fs-h3); line-height: 1.1; color: var(--step); }
-.level-head__summary { margin: 10px 0 0; max-width: 720px; font-size: var(--fs-body); line-height: 1.55; }
+.level-head__summary { margin: 10px 0 0; font-size: var(--fs-body); line-height: 1.55; }
 .level-head__stats { display: grid; gap: 14px; min-width: 210px; }
 @media (min-width: 860px) { .level-head__stats { padding-left: 28px; border-left: 1px solid var(--line); } }
 .level-head__stat { display: flex; align-items: center; gap: 12px; }
