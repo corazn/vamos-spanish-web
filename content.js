@@ -19,8 +19,8 @@ window.SITE = {
 
   /* ---------- General ---------- */
   meta: {
-    title: "VAMOS - Này học tiếng Tây Ban Nha đi",
-    description: "Lớp học tiếng Tây Ban Nha online nhóm nhỏ, kèm 1-1, 1-2, giao tiếp, luyện thi DELE.",
+    title: "VAMOS – Học tiếng Tây Ban Nha online | Nhóm nhỏ, kèm 1-1, luyện thi DELE",
+    description: "VAMOS – lớp học tiếng Tây Ban Nha online cho người Việt: lớp nhóm nhỏ, kèm 1-1, 1-2, giao tiếp và luyện thi DELE từ A1 đến B2. Hơn 1000 học viên, 230+ lớp đã khai giảng.",
   },
 
   // Leave logoImage empty ("") to use the built-in text logo "¡vamos!".
