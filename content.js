@@ -417,36 +417,49 @@ window.SITE = {
       {
         name: "Khóa A1.1",
         classes: [
-          { code: "A1.1 - 138", days: "Thứ 2 - 4",  time: "22h30 - 24h (giờ Tây Ban Nha)", start: "02/11" },
-          { code: "A1.1 - 139", days: "Thứ 4 - 6",  time: "9h - 10h30",  start: "11/11" },
-          { code: "A1.1 - 140", days: "Thứ 2 - 4",  time: "20h - 21h30", start: "09/11" },
-          { code: "A1.1 - 141", days: "Thứ 3 - 5",  time: "20h - 21h30", start: "24/11" },
+          { code: "A1.1 - 142", days: "Thứ 3 - 5",  time: "9h - 10h30",  start: "08/12" },
+          { code: "A1.1 - 143", days: "Thứ 2 - 4",  time: "20h - 21h30", start: "07/12" },
+          { code: "A1.1 - 144", days: "Thứ 3 - 5",  time: "20h - 21h30", start: "15/12" },
         ],
       },
       {
         name: "Khóa A1.2",
         classes: [
-          { code: "A1.2 - 114", days: "Thứ 7 - CN", time: "9h - 10h30",  start: "07/11" },
-          { code: "A1.2 - 124", days: "Thứ 4 - 6",  time: "9h - 10h30",  start: "18/11" },
-          { code: "A1.2 - 122", days: "Thứ 3 - 5",  time: "20h - 21h30", start: "17/11" },
+          { code: "A1.2 - 123", days: "Thứ 7 - CN", time: "9h - 10h30",  start: "12/12" },
+          { code: "A1.2 - 127", days: "Thứ 3 - 5",  time: "20h - 21h30", start: "17/12" },
+          { code: "A1.2 - 128", days: "Thứ 2 - 4",  time: "20h - 21h30", start: "21/12" },
+          { code: "A1.2 - 129", days: "Thứ 7 - CN", time: "9h - 10h30",  start: "20/12" },
+          { code: "A1.2 - 130", days: "Thứ 3 - 5",  time: "9h - 10h30",  start: "29/12" },
         ],
       },
       {
         name: "Khóa A2.1",
         classes: [
-          { code: "A2.1 - 108", days: "Thứ 7 - CN", time: "8h30 - 10h",  start: "15/11" },
+          { code: "A2.1 - 110", days: "Thứ 3 - 5",  time: "20h - 21h30", start: "15/12" },
         ],
       },
       {
         name: "Khóa A2.2",
         classes: [
-          { code: "A2.2 - 097", days: "Thứ 2 - 4",  time: "20h - 21h30", start: "11/11" },
+          { code: "A2.2 - 100", days: "Thứ 2 - 4",  time: "20h - 21h30", start: "14/12" },
+        ],
+      },
+      {
+        name: "Khóa B1.1",
+        classes: [
+          { code: "B1.1 - 090", days: "Thứ 3 - 5",  time: "20h - 21h30", start: "12/01" },
         ],
       },
       {
         name: "Khóa B1.2",
         classes: [
           { code: "B1.2 - 069", days: "Thứ 2 - 4",  time: "20h - 21h30", start: "23/11" },
+        ],
+      },
+      {
+        name: "Khóa B2.1",
+        classes: [
+          { code: "B2.1 - 062", days: "Thứ 7 - CN", time: "15h - 16h30", start: "12/12" },
         ],
       },
     ],
