@@ -821,7 +821,7 @@ body.has-lightbox { overflow: hidden; }
 }
 
 /* ============ Schedule ============ */
-.schedule { display: grid; gap: 24px; align-items: start; }
+.schedule { display: grid; gap: 24px; align-items: stretch; }
 @media (min-width: 900px) { .schedule { grid-template-columns: 1fr 1fr; } }
 .course {
   background: var(--card);
