@@ -554,7 +554,8 @@ a { color: inherit; }
 .teachers__track::-webkit-scrollbar { display: none; }
 
 .tcard {
-  flex: 0 0 clamp(240px, 26vw, 280px);
+  /* about 3 cards and a bit of the next one fit across the row */
+  flex: 0 0 max(260px, calc((100% - 32px) / 3.3));
   display: flex; flex-direction: column;
   border-radius: 20px;
   overflow: hidden;
@@ -565,7 +566,7 @@ a { color: inherit; }
 .tcard__photo { aspect-ratio: 4 / 3.4; overflow: hidden; background: var(--cream-2); }
 .tcard__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; transition: transform 0.6s ease; }
 .tcard:hover .tcard__photo img { transform: scale(1.05); }
-.tcard__body { padding: 16px 18px 20px; }
+.tcard__body { padding: 20px 24px 24px; }
 .tcard__name { font-family: var(--font-head); font-weight: 700; font-size: var(--fs-title); line-height: 1.2; margin: 0; }
 .tcard__badge {
   display: inline-block; margin-top: 6px;
