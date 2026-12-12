@@ -467,8 +467,8 @@
       return el("div", { class: "level-head__stat" }, [
         el("span", { class: "level-head__icon", html: icon, "aria-hidden": "true" }),
         el("div", null, [
-          el("div", { class: "level-head__value", text: value }),
           label ? el("div", { class: "level-head__label", text: label }) : null,
+          el("div", { class: "level-head__value", text: value }),
         ]),
       ]);
     }

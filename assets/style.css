@@ -785,7 +785,7 @@ body.has-lightbox { overflow: hidden; }
 }
 .level-head__icon svg { width: 18px; height: 18px; }
 .level-head__value { font-weight: 700; font-size: var(--fs-body); line-height: 1.2; }
-.level-head__label { font-size: var(--fs-caption); color: var(--muted); }
+.level-head__label { margin-bottom: 2px; font-size: var(--fs-caption); color: var(--muted); }
 @media (max-width: 860px) {
   .roadmap__steps { grid-template-columns: 1fr 1fr; }
   .step .step__block { min-height: 0; }

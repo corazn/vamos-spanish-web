@@ -251,7 +251,7 @@ window.SITE = {
     frequency: "2 buổi / 1 tuần",
     pendingNote: "Nội dung chi tiết đang cập nhật",
     levelLabel: "Trình độ",
-    statLabels: { hours: "Thời lượng", months: "Hoàn thành trong", frequency: "Lịch học" },
+    statLabels: { hours: "Thời lượng", months: "Hoàn thành trong", frequency: "Tần suất" },
     // The 4 steps of the roadmap; each level belongs to the step its code starts with ("A1.1" → "A1").
     stages: [
       { name: "A1", levels: "A1.1 - A1.2", color: "#e8a92c" },
