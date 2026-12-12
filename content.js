@@ -244,11 +244,10 @@ window.SITE = {
   // in the schedule below (e.g. "Khóa A1.1" ↔ "A1.1") gets a "Xem chương trình" link there.
   program: {
     title: "Chương trình học",
-    subtitle: "Chọn trình độ trong lộ trình để xem nội dung từng bài",
     unitLabel: "Unidad",
     grammarTitle: "Các điểm ngữ pháp",
     linkLabel: "Xem chương trình",
-    roadmapTitle: "Lộ trình chinh phục tiếng Tây Ban Nha",
+    roadmapTitle: "",            // heading above the level roadmap ("" to hide)
     frequency: "2 buổi / 1 tuần",
     pendingNote: "Nội dung chi tiết đang cập nhật",
     levelLabel: "Trình độ",
