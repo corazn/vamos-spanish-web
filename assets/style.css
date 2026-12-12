@@ -20,8 +20,8 @@
   /* Type scale: every text size on the page comes from these.
      Mobile (<= 600px) and large monitors (>= 1600px) redefine them at the end of this file. */
   --fs-caption: 14px;                       /* uppercase labels, meta, small links */
-  --fs-small: 16px;                         /* secondary text: descriptions, lists, buttons */
-  --fs-body: 18px;                          /* main reading text */
+  --fs-small: 16px;                         /* interface text: menu, buttons, chips, schedule details */
+  --fs-body: 18px;                          /* content people read: summaries, teacher credentials, grammar lists */
   --fs-lead: 20px;                          /* intro paragraphs, quotes */
   --fs-title: 22px;                         /* card and box titles */
   --fs-h3: 30px;                            /* level code, timeline years */
@@ -575,7 +575,7 @@ a { color: inherit; }
   font-size: var(--fs-caption); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
 }
 .tcard__creds { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
-.tcard__creds li { position: relative; padding-left: 18px; font-size: var(--fs-small); line-height: 1.45; color: #3d3535; }
+.tcard__creds li { position: relative; padding-left: 18px; font-size: var(--fs-body); line-height: 1.45; color: #3d3535; }
 .tcard__creds li::before {
   content: ""; position: absolute; left: 2px; top: 0.55em;
   width: 7px; height: 7px; border-radius: 50%; background: var(--orange);
@@ -818,7 +818,7 @@ body.has-lightbox { overflow: hidden; }
 @media (min-width: 860px) { .program__grammar { position: sticky; top: 90px; } }
 .program__grammar h3 { margin: 0 0 14px; font-family: var(--font-head); font-size: var(--fs-title); font-weight: 600; }
 .program__grammar ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.program__grammar li { position: relative; padding-left: 18px; font-size: var(--fs-small); line-height: 1.5; color: #f6e6e6; }
+.program__grammar li { position: relative; padding-left: 18px; font-size: var(--fs-body); line-height: 1.5; color: #f6e6e6; }
 .program__grammar li::before {
   content: ""; position: absolute; left: 2px; top: 0.55em;
   width: 7px; height: 7px; border-radius: 50%; background: var(--orange);
