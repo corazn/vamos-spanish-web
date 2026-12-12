@@ -344,7 +344,7 @@ a { color: inherit; }
 }
 
 /* ============ Sections ============ */
-.section { padding: 110px 0 40px; }
+.section { padding: 140px 0 60px; }
 .section__title {
   font-family: var(--font-head);
   font-weight: 700;
@@ -979,7 +979,7 @@ body.has-lightbox { overflow: hidden; }
   .hero__mark--excl { font-size: 170px; }
   .hero__mark--inv { font-size: 160px; }
   .stat { padding: 8px 10px; }
-  .section { padding-top: 80px; }
+  .section { padding-top: 96px; }
   .tl-card p, .course__code { font-size: 16px; }
   .tl-card { padding: 18px 20px; }
   .tl-year { font-size: 24px; }
