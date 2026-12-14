@@ -10,7 +10,7 @@
    - To add an item to a list, copy an existing { ... } block and paste
      it after a comma.
    - Images: put your files in the /images folder and write the path,
-     e.g. "images/lop-hoc-1.png" (.jpg, .png and .webp all work).
+     e.g. "images/lop-hoc-1.webp" (.jpg, .png and .webp all work).
      If a file is missing, the site shows
      a grey placeholder with the file name so you know what to add.
    ===================================================================== */
@@ -92,7 +92,7 @@ window.SITE = {
     subtitle: "Toàn bộ giáo viên có chuyên môn, nghiệp vụ sư phạm và kinh nghiệm vững vàng",
 
     // Teacher profiles — shown as a scrolling row of cards (photo on top, text below).
-    // "photo": any shape works, it's cropped to fit, e.g. "images/giao-vien-1.jpg".
+    // "photo": any shape works, it's cropped to fit, e.g. "images/giao-vien-1.webp".
     // "role": shown as a small badge under the name — leave it "" for no badge.
     // "bio": credentials separated by "|" — each part becomes one bullet point.
     // "focus" (optional): where the face is in the photo, e.g. "75% 50%" (left→right, top→bottom),
@@ -102,82 +102,82 @@ window.SITE = {
         name: "Cô Mẫn Nhi",
         role: "Hiệu trưởng Vamos",
         bio: "Thủ khoa đầu ra ngành ngôn ngữ Tây Ban Nha - Đại học KHXH&NV TP.HCM | Trên 5 năm kinh nghiệm dạy tiếng Tây Ban nha",
-        photo: "images/giao-vien-1.jpg",
+        photo: "images/giao-vien-1.webp",
       },
       {
         name: "Cô Đồng Đào",
         role: "",
         bio: "Thư ký thương vụ Đại Sứ Quán Tây Ban Nha | 10 năm giảng dạy tiếng Tây Ban Nha | 10 năm kinh nghiệm làm phiên dịch viên tự do cho các tổ chức, sự kiện và hội nghị đa quốc gia",
-        photo: "images/giao-vien-2.jpg",
+        photo: "images/giao-vien-2.webp",
         focus: "50% 0%",
       },
       {
         name: "Cô Ngọc Tú",
         role: "",
         bio: "Đang theo học thạc sĩ Đại học về Đào tạo giáo viên, đào tạo nghề và giảng dạy ngoại ngữ tại trường Đại Học Ceu San Pablo, Tây Ban Nha | Trên 4 năm kinh nghiệm dạy tiếng Tây Ban Nha",
-        photo: "images/giao-vien-3.jpg",
+        photo: "images/giao-vien-3.webp",
       },
       {
         name: "Thầy Tấn Bảo",
         role: "",
         bio: "Cử nhân ngôn ngữ Tây Ban Nha - Đại học KHXH&NV TP.HCM | Chứng chỉ tiếng Tây Ban Nha DELE C1 | Hơn 7 năm kinh nghiệm dạy tiếng Tây Ban Nha",
-        photo: "images/giao-vien-4.jpg",
+        photo: "images/giao-vien-4.webp",
       },
       {
         name: "Cô Vân Anh",
         role: "",
         bio: "Cử nhân Ngôn ngữ Tây Ban Nha - Đại học Hà Nội (HANU) | Hơn 7 năm kinh nghiệm giảng dạy tiếng Tây Ban Nha và tiếng Anh | MC song ngữ Tây Ban Nha - Anh, phiên biên dịch tự do",
-        photo: "images/giao-vien-5.jpg",
+        photo: "images/giao-vien-5.webp",
       },
       {
         name: "Cô Mỹ Hảo",
         role: "",
         bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha, Đại học KHXH&NV TP.HCM | Hơn 7 năm dạy tiếng Anh và tiếng Tây Ban Nha | Làm việc trong lĩnh vực công nghệ thông tin, phân tích và đánh giá dữ liệu",
-        photo: "images/giao-vien-6.jpg",
+        photo: "images/giao-vien-6.webp",
       },
       {
         name: "Cô Khánh Linh",
         role: "",
         bio: "Thạc sĩ Thiết kế trải nghiệm số - Đại học BAU, Barcelona (Tây Ban Nha) | Cử nhân loại giỏi ngành Mỹ Thuật - Đại học La Laguna (Tây Ban Nha) | Hơn 7 năm sinh sống, học tập và làm việc thực tế tại Tây Ban Nha",
-        photo: "images/giao-vien-8.jpg",
+        photo: "images/giao-vien-8.webp",
         focus: "73% 50%",
       },
       {
         name: "Cô Xuân Thơ",
         role: "",
         bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha - Đại học Hà Nội (HANU) | Học bổng trao đổi sinh Erasmus + tại trường ĐH Sevilla (Tây Ban Nha) | Từng là trợ lý văn hóa và báo chí của Đại Sứ Quán Venezuela",
-        photo: "images/giao-vien-9.jpg",
+        photo: "images/giao-vien-9.webp",
         focus: "62% 45%",
       },
       {
         name: "Cô Minh Nguyễn",
         role: "",
         bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha - Đại học Hà Nội (HANU) | Đang theo học thạc sĩ chuyên ngành giảng dạy tiếng Tây Ban Nha tại trường ĐH Universidad Antonio de Nebrija (Tây Ban Nha)",
-        photo: "images/giao-vien-7.jpg",
+        photo: "images/giao-vien-7.webp",
       },
       {
         name: "Thầy Ngọc Việt",
         role: "",
         bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha, ĐH Hà Nội (HANU) | Học bổng trao đổi sinh Erasmus+ tại ĐH Granada, Tây Ban Nha | Hơn 2 năm kinh nghiệm làm việc trong môi trường nói tiếng Tây Ban Nha như du lịch, dịch thuật, giảng dạy",
-        photo: "images/giao-vien-10.jpg",
+        photo: "images/giao-vien-10.webp",
       },
       {
         name: "Cô Ngọc Du",
         role: "",
         bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha, ĐH Hà Nội (HANU) | 4 năm kinh nghiệm giảng dạy ngoại ngữ, sở hữu nền tảng kiến thức vững chắc về văn hoá Tây Ban Nha - Mỹ Latinh",
-        photo: "images/giao-vien-11.jpg",
+        photo: "images/giao-vien-11.webp",
       },
       {
         name: "Cô Hoàng Anh",
         role: "",
         bio: "Cử nhân loại giỏi ngành ngôn ngữ Tây Ban Nha, trường Đại học Hà Nội (HANU) | 4 năm kinh nghiệm dạy ngoại ngữ offline và online | 2 năm kinh nghiệm làm việc trong môi trường sử dụng tiếng Tây Ban Nha: du lịch, dịch thuật, giảng dạy, etc",
-        photo: "images/giao-vien-12.jpg",
+        photo: "images/giao-vien-12.webp",
       },
       {
         name: "Cô Minh Châu",
         role: "",
         bio: "Cử nhân ngành Ngôn ngữ Tây Ban Nha – Chuyên ngành Biên – Phiên dịch - Đại học Hà Nội (HANU) | 4 năm kinh nghiệm giảng dạy ngoại ngữ offline và online cho học viên nhiều độ tuổi | Kinh nghiệm làm việc thực tế trong môi trường giao tiếp tiếng Tây Ban Nha như du lịch, xuất nhập khẩu, etc",
-        photo: "images/giao-vien-13.jpg",
+        photo: "images/giao-vien-13.webp",
       },
     ],
 
@@ -218,23 +218,23 @@ window.SITE = {
     initialCount: 9,          // how many photos show before "Load More"
     loadMoreLabel: "Load More",
     photos: [
-      "images/lop-hoc-1.png",
-      "images/lop-hoc-2.png",
-      "images/lop-hoc-3.png",
-      "images/lop-hoc-4.png",
-      "images/lop-hoc-5.png",
-      "images/lop-hoc-6.png",
-      "images/lop-hoc-7.png",
-      "images/lop-hoc-8.png",
-      "images/lop-hoc-9.png",
-      "images/lop-hoc-10.png",
-      "images/lop-hoc-11.png",
-      "images/lop-hoc-12.png",
-      "images/lop-hoc-13.png",
-      "images/lop-hoc-14.png",
-      "images/lop-hoc-15.jpg",
-      "images/lop-hoc-16.png",
-      "images/lop-hoc-17.jpg",
+      "images/lop-hoc-1.webp",
+      "images/lop-hoc-2.webp",
+      "images/lop-hoc-3.webp",
+      "images/lop-hoc-4.webp",
+      "images/lop-hoc-5.webp",
+      "images/lop-hoc-6.webp",
+      "images/lop-hoc-7.webp",
+      "images/lop-hoc-8.webp",
+      "images/lop-hoc-9.webp",
+      "images/lop-hoc-10.webp",
+      "images/lop-hoc-11.webp",
+      "images/lop-hoc-12.webp",
+      "images/lop-hoc-13.webp",
+      "images/lop-hoc-14.webp",
+      "images/lop-hoc-15.webp",
+      "images/lop-hoc-16.webp",
+      "images/lop-hoc-17.webp",
     ],
   },
 
@@ -478,67 +478,67 @@ window.SITE = {
       {
         quote: "Lớp học luôn trong không khí sôi động, không bị chán. Cô dạy với nhịp độ phù hợp, giảng rất dễ hiểu ạ.",
         name: "Ngọc Anh", class: "A1.1",
-        image: "images/feedback-7.jpg",
+        image: "images/feedback-7.webp",
       },
       {
         quote: "Thầy siêu hiền và dễ tính, còn rất kiên nhẫn giải thích từng từ cho mọi người học. Em thấy may mắn khi được học thầy ạ.",
         name: "Diễm Quỳnh", class: "B1.2",
-        image: "images/feedback-5.jpg",
+        image: "images/feedback-5.webp",
       },
       {
         quote: "Lớp học rất vui, cô dạy bài vừa dễ hiểu vừa rất tận tình tận tâm. Cô còn giúp em giải đáp thắc mắc và sửa lỗi rất nhiều ạ.",
         name: "Trinh", class: "A1.1",
-        image: "images/feedback-8.jpg",
+        image: "images/feedback-8.webp",
       },
       {
         quote: "Cô Vân Anh dạy khá kĩ và phù hợp với mình nên mình không có khó khăn gì.",
         name: "Trang", class: "A1.2",
-        image: "images/feedback-2.jpg",
+        image: "images/feedback-2.webp",
       },
       {
         quote: "Em thấy ổn lắm ạ, thầy dạy dễ hiểu, cũng vui tính nữa ạ.",
         name: "Bảo Hân", class: "A1.1",
-        image: "images/feedback-9.jpg",
+        image: "images/feedback-9.webp",
       },
       {
         quote: "Em thấy rất ổn ạ. Cô dạy kĩ và rất hỗ trợ học viên ạ.",
         name: "Minh Châu", class: "A2.1",
-        image: "images/feedback-4.jpg",
+        image: "images/feedback-4.webp",
       },
       {
         quote: "Học với thầy Bảo từ khoá A1 nên em quen với tiến độ giảng dạy của thầy, ngày càng suôn sẻ hơn.",
         name: "Lam", class: "A2.2",
-        image: "images/feedback-1.jpg",
+        image: "images/feedback-1.webp",
       },
       {
         quote: "Thầy Bảo dạy ổn lắm, phù hợp với chị.",
         name: "", class: "B1.1",
-        image: "images/feedback-6.jpg",
+        image: "images/feedback-6.webp",
       },
       {
         quote: "Mình thấy tiến độ học vừa phải. Cô giáo cho học sinh luyện tập nhiều.",
         name: "Billy", class: "A1.1",
-        image: "images/feedback-3.jpg",
+        image: "images/feedback-3.webp",
       },
       {
         quote: "Cô giảng vừa nghe dễ hiểu và em thấy dễ tiếp thu kiến thức từ những bài giảng của cô. Cô Minh rất dễ thương và có trách nhiệm với việc dạy học của mình ạ.",
         name: "Thùy Trang", class: "A1.1",
-        image: "images/feedback-10.jpg",
+        image: "images/feedback-10.webp",
       },
       {
         quote: "Cô dạy hay với dễ thương, take care lắm ạ.",
         name: "Quỳnh Trang", class: "A1.1",
-        image: "images/feedback-11.jpg",
+        image: "images/feedback-11.webp",
       },
       {
         quote: "Em thích học cô Linh lắm ạ, cô tâm lý mà giảng bài cũng hay quá trời luôn, nên mấy hôm nay em cố gắng thu xếp để có thể theo học tiếp lớp cô.",
         name: "Thanh Hoan", class: "A1.1",
-        image: "images/feedback-12.jpg",
+        image: "images/feedback-12.webp",
       },
       {
         quote: "Mình đăng ký lớp A2.2 của cô Hảo tiếp Vamos nhé. Nếu được thì cho mình đặt chỗ lớp của cô tới B2 luôn nha 😂",
         name: "Như Châu", class: "A2.1",
-        image: "images/feedback-13.jpg",
+        image: "images/feedback-13.webp",
       },
     ],
   },
@@ -548,10 +548,10 @@ window.SITE = {
     title: "Workshop",
     caption: "Workshop làm bánh Empanadas",
     images: [
-      "images/workshop-1.jpg",
-      "images/workshop-2.jpg",
-      "images/workshop-3.jpg",
-      "images/workshop-4.jpg",
+      "images/workshop-1.webp",
+      "images/workshop-2.webp",
+      "images/workshop-3.webp",
+      "images/workshop-4.webp",
     ],
   },
 
