@@ -62,6 +62,20 @@
     work: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18M11 12v2h2v-2"/></svg>',
     language: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 4h12v9H8l-3 3v-3H3V4Z"/><path d="M15 8h6v9h-2v3l-3-3h-4v-2"/><text x="5" y="11.5" font-size="6" font-family="sans-serif" fill="currentColor" stroke="none" font-weight="700">ES</text></svg>',
   };
+  /* ---------- start from empty slots ---------- */
+  // index.html ships with these parts already built (by tools/prerender.mjs) so search
+  // engines can read the content without running JavaScript. Empty them and build them
+  // again here, so every button, slider and tab gets its click handlers.
+  [
+    "[data-logo]", "[data-nav]", "[data-cta]", "[data-herocols]", "[data-socials]",
+    "[data-stats]", "[data-timeline]", "[data-cred] .cred__chips", "[data-teachers] .teachers__track",
+    "[data-gallery]", "[data-program]", "[data-schedule]", "[data-feedback]", ".quotes__dots",
+    "[data-workshop] .workshop__track",
+  ].forEach(function (sel) {
+    document.querySelectorAll(sel).forEach(function (n) { n.innerHTML = ""; });
+  });
+  document.querySelectorAll(".lightbox").forEach(function (n) { n.remove(); });
+
   var CALENDAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>';
   var CLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
 

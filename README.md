@@ -1,14 +1,31 @@
 # VAMOS website
 
-A static website (plain HTML/CSS/JS, no build step), ready for GitHub Pages.
+A static website (plain HTML/CSS/JS), ready for GitHub Pages.
 
 ```
 index.html        page structure (no need to edit)
 content.js        ← ALL text, links, schedule, image paths — edit this
 assets/style.css  colors, fonts, layout
 assets/main.js    builds the page from content.js
-images/           put your photos here
+images/           put your photos here (.webp, about 1000–1400 px on the long side)
+tools/prerender.mjs  writes the built page into index.html (see below)
 ```
+
+## After every change: build
+
+`index.html` holds the whole page already built, so Google can read every text
+without running JavaScript. After you change `content.js`, `assets/main.js` or
+`assets/style.css`, rebuild it before you commit:
+
+```bash
+npm install      # first time only
+npm run build
+```
+
+It also stamps a new `?v=` on the CSS/JS links, so visitors' browsers load the
+new files instead of an old cached copy. If you forget to build, visitors still
+see the new content (main.js rebuilds the page in the browser), but Google reads
+the old text until the next build.
 
 ## Editing content
 
@@ -58,8 +75,8 @@ then open http://localhost:8000
 3. On GitHub: **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 4. After ~1 minute the site is live at `https://<your-username>.github.io/vamos/`.
 
-To update the site later, edit `content.js` (you can even edit it directly on
-github.com with the pencil icon) and commit — it redeploys automatically.
+To update the site later, edit `content.js`, run `npm run build`, then commit
+and push — it redeploys automatically.
 
 Tip: name the repository `<your-username>.github.io` to get the shorter URL
 `https://<your-username>.github.io/`. A custom domain can be added under Settings → Pages.
