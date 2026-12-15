@@ -50,6 +50,13 @@ Keep the quotes and the commas between items.
   of the built-in text logo.
 - **Colors**: change the values at the top of `assets/style.css` (`--red`, `--yellow`, …).
 
+## "Tự học" pages (/tu-hoc/)
+
+The "Vamos 1 phút" lessons live in `tu-hoc.js` (one `{ ... }` block per lesson,
+images in `images/tu-hoc/`). `npm run build` turns each lesson into its own page
+`/tu-hoc/<slug>/`, rebuilds the list page `/tu-hoc/` and rewrites `sitemap.xml`.
+Styles for these pages: `assets/tu-hoc.css`. Never edit the files in `tu-hoc/` by hand.
+
 ## Preview on your computer
 
 Double-clicking `index.html` works in most browsers. If something doesn't load,

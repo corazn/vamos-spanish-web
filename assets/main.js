@@ -101,7 +101,7 @@
   var nav = document.getElementById("nav");
   document.querySelectorAll("[data-nav]").forEach(function (box) {
     (S.nav || []).forEach(function (item) {
-      box.appendChild(el("a", { href: "#" + item.target, text: item.label }));
+      box.appendChild(el("a", { href: item.url || "#" + item.target, text: item.label }));
     });
   });
   var toggle = nav.querySelector(".nav__toggle");
@@ -118,7 +118,7 @@
   // highlight the menu item of the section being read
   (function () {
     var links = nav.querySelectorAll("[data-nav] a");
-    var sections = (S.nav || []).map(function (item) { return document.getElementById(item.target); }).filter(Boolean);
+    var sections = (S.nav || []).filter(function (item) { return item.target; }).map(function (item) { return document.getElementById(item.target); }).filter(Boolean);
     if (!sections.length) return;
     var ticking = false;
     function update() {

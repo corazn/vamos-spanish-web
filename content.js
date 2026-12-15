@@ -50,6 +50,7 @@ window.SITE = {
     { label: "Lịch khai giảng",   target: "schedule" },
     { label: "Feedback học viên", target: "feedback" },
     { label: "Workshop",          target: "workshop" },
+    { label: "Tự học",            url: "/tu-hoc/" },   // "url" = link to another page
   ],
 
   // Button on the right of the menu bar. Use "url" for a link, or "target" for a section.
